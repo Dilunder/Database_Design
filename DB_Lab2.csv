@@ -1,0 +1,6 @@
+﻿recipient_id,bank_account_id,currency_to,operator_id,total,transaction_date
+1,2,EUR,1,500,3/13/2024
+2,6,GBP,2,1000,3/13/2024
+3,4,USD,3,750,3/13/2024
+4,8,EUR,4,300,3/13/2024
+5,12,GBP,5,200,3/13/2024
